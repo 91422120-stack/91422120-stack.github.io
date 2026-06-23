@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高雄地標介紹</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif; background: #f5f0eb; color: #333; }
+    nav { background: #2d5a3d; padding: 15px 0; text-align: center; }
+    nav a { color: #fff; text-decoration: none; margin: 0 20px; font-size: 18px; font-weight: bold; padding: 8px 16px; border-radius: 5px; transition: background 0.3s; }
+    nav a:hover { background: #4a7a5c; }
+    .hero { background: linear-gradient(135deg, #2d5a3d, #8fc1a8); color: #fff; text-align: center; padding: 60px 20px; }
+    .hero h1 { font-size: 48px; margin-bottom: 10px; }
+    .hero p { font-size: 20px; opacity: 0.9; }
+    .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+    h2 { text-align: center; font-size: 28px; margin-bottom: 30px; color: #2d5a3d; }
+    table { width: 100%; border-collapse: collapse; }
+    td { width: 50%; padding: 15px; vertical-align: top; }
+    .card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; height: 100%; }
+    .card:hover { transform: translateY(-5px); }
+    .card-img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .card-body { padding: 20px; }
+    .card-body h3 { font-size: 22px; margin-bottom: 10px; color: #2d5a3d; }
+    .card-body p { font-size: 15px; line-height: 1.7; color: #555; margin-bottom: 15px; }
+    .card-body a { display: inline-block; background: #2d5a3d; color: #fff; text-decoration: none; padding: 8px 20px; border-radius: 5px; font-size: 14px; transition: background 0.3s; }
+    .card-body a:hover { background: #4a7a5c; }
+    footer { background: #2d5a3d; color: #fff; text-align: center; padding: 20px; margin-top: 40px; font-size: 14px; }
+    @media (max-width: 700px) { td { width: 100%; display: block; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">首頁</a>
+    <a href="spot1.html">85大樓</a>
+    <a href="spot2.html">愛河</a>
+    <a href="spot3.html">佛光山</a>
+    <a href="review.html">心得</a>
+  </nav>
+
+  <div class="hero">
+    <h1>高雄地標介紹</h1>
+    <p>探索港都之美 — 帶你走訪高雄最具代表性的三大景點</p>
+  </div>
+
+  <div class="container">
+    <h2>熱門景點</h2>
+    <table>
+      <tr>
+        <td>
+          <div class="card">
+            <img class="card-img" src="85.png" alt="高雄85大樓">
+            <div class="card-body">
+              <h3>高雄85大樓</h3>
+              <p>高雄最具代表性的摩天大樓，樓高378公尺，曾為台灣第一高樓。頂樓觀景台可360度俯瞰高雄市景與台灣海峽，夜景尤其迷人。</p>
+              <a href="spot1.html">了解更多</a>
+            </div>
+          </div>
+        </td>
+        <td>
+          <div class="card">
+            <img class="card-img" src="love.png" alt="愛河">
+            <div class="card-body">
+              <h3>愛河</h3>
+              <p>貫穿高雄市區的浪漫河川，經多年整治後成為觀光勝地。河畔步道、咖啡館、愛河之心與定期煙火秀，日夜皆美。</p>
+              <a href="spot2.html">了解更多</a>
+            </div>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <div class="card">
+            <img class="card-img" src="god.png" alt="佛光山">
+            <div class="card-body">
+              <h3>佛光山</h3>
+              <p>台灣最大的佛教道場之一，由星雲大師創立。寺廟建築雄偉莊嚴，佛陀紀念館與世界最高銅鑄坐佛聞名海內外。</p>
+              <a href="spot3.html">了解更多</a>
+            </div>
+          </div>
+        </td>
+        <td>
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1529543544282-ea99407b8493?w=600&h=400&fit=crop" alt="心得分享">
+            <div class="card-body">
+              <h3>心得分享</h3>
+              <p>使用AI輔助製作這個高雄地標網站的過程與挑戰，從規劃、設計到內容生成，一窺人機協作的全新創作模式。</p>
+              <a href="review.html">閱讀心得</a>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 高雄地標介紹網站 | 使用AI輔助製作</p>
+  </footer>
+</body>
+</html>
